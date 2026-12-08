@@ -967,3 +967,31 @@ main {
     break-inside: avoid;
   }
 }
+
+/* Habilitação: rótulo e valor lado a lado, em linhas separadas */
+.company-data.hab-list {
+  grid-template-columns: 1fr;
+}
+
+.company-data.hab-list div {
+  border-left: 0;
+}
+
+@media (min-width: 40rem) {
+  .company-data.hab-list div {
+    grid-template-columns: 22rem 1fr;
+    gap: 0.2rem 1.5rem;
+    align-items: baseline;
+  }
+}
+
+/* Rótulo das seções sempre em uma linha a partir de 48rem */
+@media (min-width: 48rem) {
+  .section-head {
+    grid-template-columns: 11rem 1fr;
+  }
+
+  .section-index {
+    white-space: nowrap;
+  }
+}
