@@ -5,16 +5,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Acessibilidade — Pythonbyte Software Services Ltda.</title>
     <meta name="description" content="Declaração de acessibilidade do site institucional da Pythonbyte Software Services Ltda. e canal para reportar barreiras.">
-    <link rel="canonical" href="https://pythonbyte.github.io/acessibilidade.html">
+    <link rel="canonical" href="https://pythonbyte.com.br/acessibilidade.html">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
     <meta name="theme-color" content="#152536">
     <meta property="og:type" content="website">
     <meta property="og:locale" content="pt_BR">
     <meta property="og:site_name" content="Pythonbyte">
     <meta property="og:title" content="Acessibilidade — Pythonbyte Software Services Ltda.">
     <meta property="og:description" content="Declaração de acessibilidade do site institucional da Pythonbyte e canal para reportar barreiras.">
-    <meta property="og:url" content="https://pythonbyte.github.io/acessibilidade.html">
-    <meta property="og:image" content="https://pythonbyte.github.io/og.png">
+    <meta property="og:url" content="https://pythonbyte.com.br/acessibilidade.html">
+    <meta property="og:image" content="https://pythonbyte.com.br/og.png">
     <meta property="og:image:alt" content="Pythonbyte Software Services Ltda.">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -24,7 +26,7 @@
     <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
     <header class="site-header">
       <div class="wrap">
-        <a class="logo" href="index.html">
+        <a class="logo" href="index.html#inicio">
           <svg class="logo-mark" viewBox="0 0 32 32" width="32" height="32" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
             <rect width="32" height="32" rx="5" fill="#152536" stroke="#C4A06A" stroke-width="1.5"/>
             <rect x="6" y="25" width="8" height="1.5" fill="#C4A06A"/>
@@ -32,16 +34,20 @@
           </svg>
           <span class="logo-text">PYTHONBYTE</span>
         </a>
-        <nav class="site-nav" aria-label="Principal">
-          <ul>
-            <li><a href="index.html#inicio">Início</a></li>
-            <li><a href="index.html#sobre">Sobre</a></li>
-            <li><a href="index.html#servicos">Serviços</a></li>
-            <li><a href="index.html#projetos">Projetos</a></li>
-            <li><a href="index.html#experiencia">Experiência</a></li>
-            <li><a href="index.html#contato">Contato</a></li>
-          </ul>
-        </nav>
+        <details class="menu">
+          <summary>Menu</summary>
+          <nav class="site-nav" aria-label="Principal">
+            <ul>
+              <li><a href="index.html#sobre">Sobre</a></li>
+              <li><a href="index.html#servicos">Serviços</a></li>
+              <li><a href="index.html#clientes">Clientes</a></li>
+              <li><a href="index.html#produtos">Produtos</a></li>
+              <li><a href="index.html#responsavel-tecnico">Responsável técnico</a></li>
+              <li><a href="index.html#habilitacao">Habilitação</a></li>
+              <li><a href="index.html#contato">Contato</a></li>
+            </ul>
+          </nav>
+        </details>
       </div>
     </header>
     <main id="conteudo">
@@ -63,12 +69,14 @@
               <li>Link para pular direto ao conteúdo principal.</li>
               <li>Hierarquia de títulos e contraste entre texto e fundo pensados para leitura.</li>
               <li>Indicador de foco visível nos links e demais elementos interativos.</li>
-              <li>Layout responsivo, para uso em telas estreitas e amplas.</li>
-              <li>Funcionamento sem JavaScript e sem dependência de fontes ou scripts externos.</li>
+              <li>Layout responsivo, para uso em telas estreitas e amplas, com menu recolhível em telas estreitas feito com elementos HTML nativos (details/summary).</li>
+              <li>Áreas de toque de pelo menos 44 px de altura em links e botões.</li>
+              <li>Funcionamento sem JavaScript e sem dependência de fontes ou scripts externos. A página inicial contém apenas marcação de dados estruturados (JSON-LD), que não é código executável.</li>
               <li>Textos alternativos em imagens que transmitem informação, quando houver.</li>
             </ul>
             <h2>Como reportar uma barreira</h2>
-            <p>Se encontrar alguma dificuldade para usar este site, escreva para <a href="mailto:eduardommelgaco@gmail.com">eduardommelgaco@gmail.com</a>, descrevendo a página, o recurso utilizado e o problema observado.</p>
+            <p>Se encontrar alguma dificuldade para usar este site, escreva para o e-mail abaixo, descrevendo a página, o recurso utilizado e o problema observado.</p>
+            <p><a class="mail-link" href="mailto:contato@pythonbyte.com.br">contato@pythonbyte.com.br</a></p>
           </div>
         </div>
       </div>
